@@ -1,0 +1,28 @@
+name: Feature Request
+description: Suggest an improvement aligned with HoverNib's lightweight native design
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        HoverNib is designed to stay fast, native (AppKit + CoreGraphics), offline, and free of Screen Recording or Accessibility permissions. Please keep this scope in mind when proposing changes.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: What workflow or pain point does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe how you envision this working.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Optional. Any workarounds or alternative designs you considered.

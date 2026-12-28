@@ -1,0 +1,47 @@
+// 由 Scripts/GenerateBrand.swift 生成，请在脚本中修改原始路径。
+import CoreGraphics
+
+enum BrandMark {
+    // 左上角为原点，18 × 18 点。模板图标的两种颜色应相同。
+    static func draw(in context: CGContext, color: CGColor, accent: CGColor) {
+        context.saveGState()
+        context.beginPath()
+        context.setFillColor(accent)
+        context.move(to: .init(x: 2.0, y: 10.0))
+        context.addCurve(to: .init(x: 4.0, y: 10.0), control1: .init(x: 2.0, y: 8.67), control2: .init(x: 4.0, y: 8.67))
+        context.addLine(to: .init(x: 4.0, y: 12.5))
+        context.addCurve(to: .init(x: 5.5, y: 14.0), control1: .init(x: 4.0, y: 13.33), control2: .init(x: 4.67, y: 14.0))
+        context.addLine(to: .init(x: 8.0, y: 14.0))
+        context.addCurve(to: .init(x: 8.0, y: 16.0), control1: .init(x: 9.33, y: 14.0), control2: .init(x: 9.33, y: 16.0))
+        context.addLine(to: .init(x: 5.5, y: 16.0))
+        context.addCurve(to: .init(x: 2.0, y: 12.5), control1: .init(x: 3.57, y: 16.0), control2: .init(x: 2.0, y: 14.43))
+        context.closePath()
+        context.fillPath()
+        context.setFillColor(color)
+        context.move(to: .init(x: 9.74, y: 3.7))
+        context.addLine(to: .init(x: 10.96, y: 2.48))
+        context.addQuadCurve(to: .init(x: 12.88, y: 2.48), control: .init(x: 11.92, y: 1.52))
+        context.addLine(to: .init(x: 15.52, y: 5.12))
+        context.addQuadCurve(to: .init(x: 15.52, y: 7.04), control: .init(x: 16.48, y: 6.08))
+        context.addLine(to: .init(x: 14.3, y: 8.26))
+        context.closePath()
+        context.fillPath()
+        context.setFillColor(color)
+        context.move(to: .init(x: 8.84, y: 4.6))
+        context.addLine(to: .init(x: 13.4, y: 9.16))
+        context.addLine(to: .init(x: 12.07, y: 11.32))
+        context.addQuadCurve(to: .init(x: 11.5, y: 11.69), control: .init(x: 11.89, y: 11.62))
+        context.addLine(to: .init(x: 6.37, y: 12.68))
+        context.addLine(to: .init(x: 8.878, y: 10.172))
+        context.addCurve(to: .init(x: 10.292, y: 9.492), control1: .init(x: 9.447, y: 10.28), control2: .init(x: 10.021, y: 10.005))
+        context.addCurve(to: .init(x: 10.058, y: 7.942), control1: .init(x: 10.563, y: 8.98), control2: .init(x: 10.468, y: 8.351))
+        context.addCurve(to: .init(x: 8.508, y: 7.708), control1: .init(x: 9.649, y: 7.532), control2: .init(x: 9.02, y: 7.437))
+        context.addCurve(to: .init(x: 7.828, y: 9.122), control1: .init(x: 7.995, y: 7.979), control2: .init(x: 7.72, y: 8.553))
+        context.addLine(to: .init(x: 5.32, y: 11.63))
+        context.addLine(to: .init(x: 6.31, y: 6.5))
+        context.addQuadCurve(to: .init(x: 6.68, y: 5.93), control: .init(x: 6.38, y: 6.11))
+        context.closePath()
+        context.fillPath()
+        context.restoreGState()
+    }
+}

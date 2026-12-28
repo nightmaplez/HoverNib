@@ -1,0 +1,28 @@
+# Swift / Xcode build artifacts
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdata/
+
+# Local release bundles and build staging
+dist/
+
+# Local AI assistant configs and private benchmark notes
+AGENTS.md
+AGENSTS.md
+CLAUDE.md
+.claude/
+.cursor/
+.cursorrules
+.agent/
+.agents/
+PERFORMANCE.md
+
+# OS and editor files
+.DS_Store
+*.swp
+*.swo
+*~
+*.log
